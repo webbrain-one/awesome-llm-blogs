@@ -1,7 +1,9 @@
+
+
 # Awesome LLM-related Blogs (and papers, curated lists, forum threads...)
 Sources about LLM that I'm actively following.
 
-## 🏢 Compaies & organizations
+## 🏢 Companies & organizations
 
 - [OpenAI](https://openai.com/blog)
 - [HuggingFace](https://huggingface.co/blog)
@@ -53,4 +55,4 @@ Sources about LLM that I'm actively following.
 
 ## 😉 Misc
 
-- [NTK-aware scaled rope](https://www.reddit.com/r/LocalLLaMA/comments/14lz7j5/ntkaware_scaled_rope_allows_llama_models_to_have/) - @bloc97 proposed NTK-aware scaled RoPE in this reddit post. 
+- [NTK-aware scaled rope](https://www.reddit.com/r/LocalLLaMA/comments/14lz7j5/ntkaware_scaled_rope_allows_llama_models_to_have/) - @bloc97 proposed NTK-aware scaled RoPE in this reddit post.
